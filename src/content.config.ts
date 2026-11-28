@@ -14,8 +14,8 @@ const posts = defineCollection({
     layout: z.string().default("../../layouts/BlogPost.astro"),
     title: z.string(),
     pubDate: z.coerce.date(),
-    draft: z.coerce.boolean(),
-    rssOnly: z.coerce.boolean(),
+    draft: z.coerce.boolean().default(false),
+    rssOnly: z.coerce.boolean().default(false),
     style: z.string().optional(),
   })
 });

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import {computed, defineOptions, defineProps} from "vue";
+import {computed} from "vue";
 defineOptions({
   name: "DateDisplay",
 })

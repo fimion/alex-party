@@ -15,7 +15,13 @@ export default defineConfig({
   },
   integrations: [mdx(), sitemap(), vue()],
   output: "static",
-  adapter: netlify({}),
+  adapter: netlify({
+    devFeatures: {
+      environmentVariables: false,
+      images: true,
+      edgeFunctions: false,
+    },
+  }),
   server: {
     host: "0.0.0.0",
   },
