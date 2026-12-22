@@ -20,6 +20,8 @@ export const GET = async () => {
 		site: import.meta.env.SITE,
 		stylesheet: '/rss/styles.xsl',
 		items: await Promise.all(posts),
+		customData:`<script xmlns="http://www.w3.org/1999/xhtml">window.xsltUsePolyfillOnlyIfNeeded = true;</script>
+<script src="/rss/xslt-polyfill.min.js" xmlns="http://www.w3.org/1999/xhtml"></script>`
 	});
 	rssResponse.headers.delete('Content-Type');
 	rssResponse.headers.set('Content-Type', 'text/xml; charset=utf-8');

@@ -12,19 +12,21 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/mdx": "^8.1.6",
-    "@astrojs/netlify": "^8.2.14",
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.6",
-    "@astrojs/vue": "^7.1.6",
+    "@astrojs/mdx": "^8.2.1",
+    "@astrojs/netlify": "^8.3.0",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
+    "@astrojs/vue": "^7.1.7",
     "@lit/task": "^1.0.3",
     "@staticcms/core": "^4.3.0",
-    "astro": "^7.4.13",
+    "astro": "^7.5.3",
     "htm": "^3.1.1",
     "lit": "^3.3.3",
     "lodash-es": "^4.18.1",
     "prismjs": "^1.29.0",
     "sanitize-html": "^2.18.2",
-    "vue": "^3.5.46"
+    "vite-plugin-static-copy": "^4.1.1",
+    "vue": "^3.5.46",
+    "xslt-polyfill": "^1.0.41"
   }
 }

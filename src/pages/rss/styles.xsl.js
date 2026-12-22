@@ -1,5 +1,5 @@
 
-import globalCss from '../../styles/global.css?raw';
+import globalCss from '../../styles/global.css?url';
 export async function GET(){
   return new Response(`<?xml version="1.0" encoding="utf-8"?>
 <!--
@@ -51,8 +51,8 @@ This file is in BETA. Please test and contribute to the discussion:
       <title><xsl:value-of select="/rss/channel/title"/> Web Feed</title>
       <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
       <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"/>
+      <link rel="stylesheet" type="text/css" href="${globalCss}" />
       <style>/* <![CDATA[ */
-      ${globalCss}
       .header{
         display: block;
         height: auto;
