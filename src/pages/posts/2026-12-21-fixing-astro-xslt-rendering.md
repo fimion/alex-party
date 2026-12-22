@@ -69,7 +69,7 @@ export const GET = async () => {
 
 ### Longer Explanation
 
-Since an RSS feed is a valid XML document, we can use the [`XHTML namespace`]() to allow a `<script />` tag to run inside our RSS feed. [Mason Freed](https://github.com/mfreed7/) maintains an [XSLT 1.0 polyfill](https://github.com/mfreed7/xslt_polyfill) that will run within an rss feed. 
+Since an RSS feed is a valid XML document, we can use the [`XHTML namespace`](https://www.w3.org/TR/xhtml1/) to allow a `<script />` tag to run inside our RSS feed. [Mason Freed](https://github.com/mfreed7/) maintains an [XSLT 1.0 polyfill](https://github.com/mfreed7/xslt_polyfill) that will run within an rss feed. 
 
 We need to make sure the polyfill gets moved to our build assets, which we do by using the `vite-plugin-static-copy` package which will copy the needed file out of our `node_modules` folder and into the build area so it can be used by the browser.
 
